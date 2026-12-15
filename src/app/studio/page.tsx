@@ -1127,6 +1127,7 @@ export default function Studio2Page() {
     state: PageState | null;
   } | null>(null);
   const [progress, setProgress] = useState<string | null>(null);
+  const [hideLogo, setHideLogo] = useState(false);
 
   const canvasRef = useRef<HTMLDivElement | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
@@ -1372,12 +1373,9 @@ export default function Studio2Page() {
   }
 
   function expectedImageCount(st: PageState) {
-    // kampanya sayfası: logo + hediye ürün görselleri
-    if (st.pageMode === "kampanya") {
-      return st.slots.slice(0, st.giftCount).filter((x) => x.imageUrl).length + 1;
-    }
-    // slot görselleri + logo
-    return st.slots.slice(0, st.count).filter((x) => x.imageUrl).length + 1;
+    const slotCount = st.pageMode === "kampanya" ? st.giftCount : st.count;
+    return st.slots.slice(0, slotCount).filter((x) => x.imageUrl).length +
+      (hideLogo ? 0 : 1);
   }
 
   /** bg verilmezse o anki zemin kullanılır. Kuyruk dışa aktarımında MUTLAKA
@@ -2894,6 +2892,16 @@ export default function Studio2Page() {
             >
               Katalog Durumu
             </button>
+            <label className="flex items-center gap-2 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm font-semibold">
+              <input
+                type="checkbox"
+                checked={hideLogo}
+                disabled={Boolean(busy)}
+                onChange={(e) => setHideLogo(e.target.checked)}
+                className="h-4 w-4 accent-zinc-900"
+              />
+              Logoyu gizle
+            </label>
             <button
               type="button"
               onClick={() => void downloadJpg()}
@@ -3911,22 +3919,24 @@ export default function Studio2Page() {
                         gap: 24,
                       }}
                     >
-                      <div>
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
-                          src={
-                            ground.ink === "#FFFFFF"
-                              ? "/images/logos/kulalilar-mark-light.png"
-                              : "/images/logos/kulalilar-mark-dark.png"
-                          }
-                          alt="KULALILAR"
-                          crossOrigin="anonymous"
-                          style={{
-                            height: 112,
-                            width: "auto",
-                            display: "block",
-                          }}
-                        />
+                      <div style={{ minHeight: 112 }}>
+                        {!hideLogo ? (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img
+                            src={
+                              ground.ink === "#FFFFFF"
+                                ? "/images/logos/kulalilar-mark-light.png"
+                                : "/images/logos/kulalilar-mark-dark.png"
+                            }
+                            alt="KULALILAR"
+                            crossOrigin="anonymous"
+                            style={{
+                              height: 112,
+                              width: "auto",
+                              display: "block",
+                            }}
+                          />
+                        ) : null}
                       </div>
                       <div style={{ textAlign: "right" }}>
                         <span
