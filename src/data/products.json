@@ -6340,5 +6340,1580 @@
     "brand": "qua-seramik",
     "size": "60x120",
     "image": "/urunler/qua-seramik/60x120/terrazzo cream.png"
+  },
+  {
+    "id": "bien-seramik-120x120-bona-dea-light-grey-120",
+    "name": "bona dea light grey 120",
+    "brand": "bien-seramik",
+    "size": "120x120",
+    "image": "/urunler/bien-seramik/120x120/bona dea light grey 120.png"
+  },
+  {
+    "id": "bien-seramik-120x180-artemoderna",
+    "name": "ARTEMODERNA",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/ARTEMODERNA.png"
+  },
+  {
+    "id": "bien-seramik-120x180-brunella",
+    "name": "BRUNELLA",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/BRUNELLA.png"
+  },
+  {
+    "id": "bien-seramik-120x180-capraia",
+    "name": "capraia",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/capraia.png"
+  },
+  {
+    "id": "bien-seramik-120x180-cleopatra-bookmatch-a",
+    "name": "CLEOPATRA BOOKMATCH (A)",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/CLEOPATRA BOOKMATCH (A).png"
+  },
+  {
+    "id": "bien-seramik-120x180-cleopatra-bookmatch-b",
+    "name": "CLEOPATRA BOOKMATCH (B)",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/CLEOPATRA BOOKMATCH (B).png"
+  },
+  {
+    "id": "bien-seramik-120x180-gris-morado",
+    "name": "GRİS MORADO",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/GRİS MORADO.png"
+  },
+  {
+    "id": "bien-seramik-120x180-hampton-grey",
+    "name": "HAMPTON GREY",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/HAMPTON GREY.png"
+  },
+  {
+    "id": "bien-seramik-120x180-lusso-sky",
+    "name": "LUSSO SKY",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/LUSSO SKY.png"
+  },
+  {
+    "id": "bien-seramik-120x180-maestro",
+    "name": "MAESTRO",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/MAESTRO.png"
+  },
+  {
+    "id": "bien-seramik-120x180-magnifique-black-a",
+    "name": "MAGNIFIQUE BLACK (A)",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/MAGNIFIQUE BLACK (A).png"
+  },
+  {
+    "id": "bien-seramik-120x180-magnifique-black-b",
+    "name": "MAGNIFIQUE BLACK (B)",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/MAGNIFIQUE BLACK (B).png"
+  },
+  {
+    "id": "bien-seramik-120x180-magnifique-black",
+    "name": "MAGNIFIQUE BLACK",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/MAGNIFIQUE BLACK.png"
+  },
+  {
+    "id": "bien-seramik-120x180-nebbioso",
+    "name": "NEBBIOSO",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/NEBBIOSO.png"
+  },
+  {
+    "id": "bien-seramik-120x180-newport",
+    "name": "NEWPORT",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/NEWPORT.png"
+  },
+  {
+    "id": "bien-seramik-120x180-root-ash-120x180",
+    "name": "ROOT ASH 120x180",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/ROOT ASH 120x180.png"
+  },
+  {
+    "id": "bien-seramik-120x180-root-silver",
+    "name": "ROOT SILVER",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/ROOT SILVER.png"
+  },
+  {
+    "id": "bien-seramik-120x180-rustic-art-bookmatch",
+    "name": "RUSTİC ART BOOKMATCH",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/RUSTİC ART BOOKMATCH.png"
+  },
+  {
+    "id": "bien-seramik-120x180-rustic-art-1",
+    "name": "RUSTİC ART",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/RUSTİC ART.png"
+  },
+  {
+    "id": "bien-seramik-120x180-statuario-goya",
+    "name": "STATUARIO GOYA",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/STATUARIO GOYA.png"
+  },
+  {
+    "id": "bien-seramik-120x180-white-star",
+    "name": "White Star",
+    "brand": "bien-seramik",
+    "size": "120x180",
+    "image": "/urunler/bien-seramik/120x180/White Star.png"
+  },
+  {
+    "id": "bien-seramik-15x60-zigana-mese-15x60",
+    "name": "zigana meşe 15x60",
+    "brand": "bien-seramik",
+    "size": "15x60",
+    "image": "/urunler/bien-seramik/15x60/zigana meşe 15x60.png"
+  },
+  {
+    "id": "bien-seramik-20x120-marrakesh-wood",
+    "name": "marrakesh-wood",
+    "brand": "bien-seramik",
+    "size": "20x120",
+    "image": "/urunler/bien-seramik/20x120/marrakesh-wood.png"
+  },
+  {
+    "id": "bien-seramik-30x40-europe-white",
+    "name": "europe white",
+    "brand": "bien-seramik",
+    "size": "30x40",
+    "image": "/urunler/bien-seramik/30x40/europe white.png"
+  },
+  {
+    "id": "bien-seramik-30x40-saten-havuz-mavi",
+    "name": "saten-havuz-mavi",
+    "brand": "bien-seramik",
+    "size": "30x40",
+    "image": "/urunler/bien-seramik/30x40/saten-havuz-mavi.png"
+  },
+  {
+    "id": "bien-seramik-30x60-cemento-graphite",
+    "name": "cemento-graphite",
+    "brand": "bien-seramik",
+    "size": "30x60",
+    "image": "/urunler/bien-seramik/30x60/cemento-graphite.png"
+  },
+  {
+    "id": "bien-seramik-30x90-adria-beyaz",
+    "name": "adria beyaz",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/adria beyaz.png"
+  },
+  {
+    "id": "bien-seramik-30x90-la-vita-decofon",
+    "name": "la vita decofon",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/la vita decofon.png"
+  },
+  {
+    "id": "bien-seramik-30x90-mirko",
+    "name": "mirko",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/mirko.png"
+  },
+  {
+    "id": "bien-seramik-30x90-paris-black-decofon",
+    "name": "paris black decofon",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/paris black decofon.png"
+  },
+  {
+    "id": "bien-seramik-30x90-paris-black",
+    "name": "paris black",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/paris black.png"
+  },
+  {
+    "id": "bien-seramik-30x90-paris-white-decofon",
+    "name": "paris white decofon",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/paris white decofon.png"
+  },
+  {
+    "id": "bien-seramik-30x90-valor-black-3-9",
+    "name": "valor black 3 9",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/valor black 3 9.png"
+  },
+  {
+    "id": "bien-seramik-30x90-vigo-beyaz",
+    "name": "vigo beyaz",
+    "brand": "bien-seramik",
+    "size": "30x90",
+    "image": "/urunler/bien-seramik/30x90/vigo beyaz.png"
+  },
+  {
+    "id": "bien-seramik-40x120-antique-carrara-40x120",
+    "name": "antique carrara 40x120",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/antique carrara 40x120.png"
+  },
+  {
+    "id": "bien-seramik-40x120-antique-carrara-decofon",
+    "name": "antique carrara decofon",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/antique carrara decofon.png"
+  },
+  {
+    "id": "bien-seramik-40x120-grand-ash-organic-decofon",
+    "name": "grand ash organic decofon",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/grand ash organic decofon.png"
+  },
+  {
+    "id": "bien-seramik-40x120-lexa-decofon",
+    "name": "lexa decofon",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/lexa decofon.png"
+  },
+  {
+    "id": "bien-seramik-40x120-lexa",
+    "name": "lexa",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/lexa.png"
+  },
+  {
+    "id": "bien-seramik-40x120-lima",
+    "name": "lima",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/lima.png"
+  },
+  {
+    "id": "bien-seramik-40x120-pangea-boho-light-grey",
+    "name": "pangea boho light grey",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/pangea boho light grey.png"
+  },
+  {
+    "id": "bien-seramik-40x120-pangea-light-grey",
+    "name": "pangea light grey",
+    "brand": "bien-seramik",
+    "size": "40x120",
+    "image": "/urunler/bien-seramik/40x120/pangea light grey.png"
+  },
+  {
+    "id": "bien-seramik-45x45-fair-nero-45",
+    "name": "fair nero 45",
+    "brand": "bien-seramik",
+    "size": "45x45",
+    "image": "/urunler/bien-seramik/45x45/fair nero 45.png"
+  },
+  {
+    "id": "bien-seramik-50x50-loreto-dark",
+    "name": "loreto-dark",
+    "brand": "bien-seramik",
+    "size": "50x50",
+    "image": "/urunler/bien-seramik/50x50/loreto-dark.png"
+  },
+  {
+    "id": "bien-seramik-60x120-concept-beige-60x120",
+    "name": "concept beige 60x120",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/concept beige 60x120.png"
+  },
+  {
+    "id": "bien-seramik-60x120-concept-light-grey",
+    "name": "concept light grey",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/concept light grey.png"
+  },
+  {
+    "id": "bien-seramik-60x120-marsala",
+    "name": "marsala",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/marsala.png"
+  },
+  {
+    "id": "bien-seramik-60x120-mystic",
+    "name": "mystic",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/mystic.png"
+  },
+  {
+    "id": "bien-seramik-60x120-naos-white",
+    "name": "naos white",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/naos white.png"
+  },
+  {
+    "id": "bien-seramik-60x120-new-pietra-moda-60x120",
+    "name": "new pietra moda 60x120",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/new pietra moda 60x120.png"
+  },
+  {
+    "id": "bien-seramik-60x120-pamfilya-grey-60x120",
+    "name": "pamfilya grey 60x120",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/pamfilya grey 60x120.png"
+  },
+  {
+    "id": "bien-seramik-60x120-piacentina",
+    "name": "piacentina",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/piacentina.png"
+  },
+  {
+    "id": "bien-seramik-60x120-simirna-grey",
+    "name": "simirna grey",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/simirna grey.png"
+  },
+  {
+    "id": "bien-seramik-60x120-travel-beige",
+    "name": "travel beige",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/travel beige.png"
+  },
+  {
+    "id": "bien-seramik-60x120-traverten-beige-3d",
+    "name": "traverten beige 3D",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/traverten beige 3D.png"
+  },
+  {
+    "id": "bien-seramik-60x120-wilbur-grey-60x120",
+    "name": "wilbur grey 60x120",
+    "brand": "bien-seramik",
+    "size": "60x120",
+    "image": "/urunler/bien-seramik/60x120/wilbur grey 60x120.png"
+  },
+  {
+    "id": "bien-seramik-60x60-urun",
+    "name": " ",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/ .png"
+  },
+  {
+    "id": "bien-seramik-60x60-adria-brown-60x60",
+    "name": "adria brown 60X60",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/adria brown 60X60.png"
+  },
+  {
+    "id": "bien-seramik-60x60-bona-dea-dark-grey-60x60",
+    "name": "bona dea dark grey 60x60",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/bona dea dark grey 60x60.png"
+  },
+  {
+    "id": "bien-seramik-60x60-bona-dea-dark-grey-decofon-60x60",
+    "name": "bona dea dark grey decofon 60x60",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/bona dea dark grey decofon 60x60.png"
+  },
+  {
+    "id": "bien-seramik-60x60-calacatta-beyaz-60x60",
+    "name": "calacatta beyaz 60x60",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/calacatta beyaz 60x60.png"
+  },
+  {
+    "id": "bien-seramik-60x60-la-vita-white-6",
+    "name": "la vita white 6",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/la vita white 6.png"
+  },
+  {
+    "id": "bien-seramik-60x60-magellan-bone-60x60",
+    "name": "magellan bone 60x60",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/magellan bone 60x60.png"
+  },
+  {
+    "id": "bien-seramik-60x60-motto-bone-60x60",
+    "name": "motto bone 60x60",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/motto bone 60x60.png"
+  },
+  {
+    "id": "bien-seramik-60x60-vetro-beyaz",
+    "name": "vetro beyaz",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/vetro beyaz.png"
+  },
+  {
+    "id": "bien-seramik-60x60-vitus-white",
+    "name": "vitus white",
+    "brand": "bien-seramik",
+    "size": "60x60",
+    "image": "/urunler/bien-seramik/60x60/vitus white.jpg"
+  },
+  {
+    "id": "bien-seramik-61x61-cemento-ivory",
+    "name": "cemento ivory",
+    "brand": "bien-seramik",
+    "size": "61x61",
+    "image": "/urunler/bien-seramik/61x61/cemento ivory.png"
+  },
+  {
+    "id": "gural-seramik-60x120-stone-bone",
+    "name": "stone bone",
+    "brand": "gural-seramik",
+    "size": "60x120",
+    "image": "/urunler/gural-seramik/60x120/stone bone.png"
+  },
+  {
+    "id": "gural-seramik-60x120-stone-fume",
+    "name": "stone fume",
+    "brand": "gural-seramik",
+    "size": "60x120",
+    "image": "/urunler/gural-seramik/60x120/stone fume.png"
+  },
+  {
+    "id": "gural-seramik-60x120-stone-gri",
+    "name": "stone gri",
+    "brand": "gural-seramik",
+    "size": "60x120",
+    "image": "/urunler/gural-seramik/60x120/stone gri.png"
+  },
+  {
+    "id": "gural-seramik-60x120-valero-6-12",
+    "name": "valero 6.12",
+    "brand": "gural-seramik",
+    "size": "60x120",
+    "image": "/urunler/gural-seramik/60x120/valero 6.12.png"
+  },
+  {
+    "id": "gural-seramik-60x60-carmen-white-60x60",
+    "name": "carmen white 60x60",
+    "brand": "gural-seramik",
+    "size": "60x60",
+    "image": "/urunler/gural-seramik/60x60/carmen white 60x60.png"
+  },
+  {
+    "id": "qua-seramik-100x100-gris-travertino",
+    "name": "gris travertino",
+    "brand": "qua-seramik",
+    "size": "100x100",
+    "image": "/urunler/qua-seramik/100x100/gris travertino.png"
+  },
+  {
+    "id": "qua-seramik-120x180-amazonite-120x180",
+    "name": "amazonite 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/amazonite 120x180.png"
+  },
+  {
+    "id": "qua-seramik-120x180-ark-silver-120x180",
+    "name": "ark silver 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/ark silver 120x180.png"
+  },
+  {
+    "id": "qua-seramik-120x180-barga-bookmatch-b-120x180",
+    "name": "barga bookmatch (B) 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/barga bookmatch (B) 120x180.png"
+  },
+  {
+    "id": "qua-seramik-120x180-cascada-bookmatch-b",
+    "name": "cascada bookmatch (B)",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/cascada bookmatch (B).png"
+  },
+  {
+    "id": "qua-seramik-120x180-concept-taupe-120x180",
+    "name": "concept taupe 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/concept taupe 120x180.png"
+  },
+  {
+    "id": "qua-seramik-120x180-gaios-bookmatch-120x180",
+    "name": "gaios bookmatch 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/gaios bookmatch 120x180.png"
+  },
+  {
+    "id": "qua-seramik-120x180-luna-cool-grey-120x180",
+    "name": "luna cool grey 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/luna cool grey 120x180.png"
+  },
+  {
+    "id": "qua-seramik-120x180-marmi-statuario",
+    "name": "marmi statuario",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/marmi statuario.png"
+  },
+  {
+    "id": "qua-seramik-120x180-martins-marble-dark",
+    "name": "martins marble dark",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/martins marble dark.png"
+  },
+  {
+    "id": "qua-seramik-120x180-terra-bianca-120x180",
+    "name": "terra bianca 120x180",
+    "brand": "qua-seramik",
+    "size": "120x180",
+    "image": "/urunler/qua-seramik/120x180/terra bianca 120x180.png"
+  },
+  {
+    "id": "qua-seramik-30x90-apollo",
+    "name": "apollo",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/apollo.png"
+  },
+  {
+    "id": "qua-seramik-30x90-astoria-crema-decofon",
+    "name": "astoria crema decofon",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/astoria crema decofon.png"
+  },
+  {
+    "id": "qua-seramik-30x90-marmol-oldlace-decofon",
+    "name": "marmol oldlace decofon",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/marmol oldlace decofon.png"
+  },
+  {
+    "id": "qua-seramik-30x90-olina-beyaz",
+    "name": "olina-beyaz",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/olina-beyaz.png"
+  },
+  {
+    "id": "qua-seramik-30x90-opis-beyaz-decofon",
+    "name": "opis beyaz decofon",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/opis beyaz decofon.png"
+  },
+  {
+    "id": "qua-seramik-30x90-priene-siyah",
+    "name": "priene siyah",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/priene siyah.png"
+  },
+  {
+    "id": "qua-seramik-30x90-tales-beyaz-decofon",
+    "name": "tales beyaz decofon",
+    "brand": "qua-seramik",
+    "size": "30x90",
+    "image": "/urunler/qua-seramik/30X90/tales beyaz decofon.jpg"
+  },
+  {
+    "id": "qua-seramik-40x120-lenox-grey-triangle-decofon",
+    "name": "lenox grey triangle decofon",
+    "brand": "qua-seramik",
+    "size": "40x120",
+    "image": "/urunler/qua-seramik/40X120/lenox grey triangle decofon.png"
+  },
+  {
+    "id": "qua-seramik-60x120-adore-beige-60x120",
+    "name": "adore beige 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/adore beige 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-adore-grej-60x120",
+    "name": "adore grej 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/adore grej 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-almond-travertine-60x120",
+    "name": "almond travertine 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/almond travertine 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-almond-travertine-white-60x120",
+    "name": "almond travertine white 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/almond travertine white 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-alya-grey-60x120",
+    "name": "alya grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/alya grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-aquiver-60x120",
+    "name": "aquiver 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/aquiver 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-aria-stone-fumo",
+    "name": "aria stone fumo",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/aria stone fumo.png"
+  },
+  {
+    "id": "qua-seramik-60x120-ark-white-60x120",
+    "name": "ark white 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/ark white 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-artwork-decofon-60x120",
+    "name": "artwork decofon 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/artwork decofon 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-belle-anthracite",
+    "name": "belle anthracite",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/belle anthracite.png"
+  },
+  {
+    "id": "qua-seramik-60x120-belle-grey-60x120",
+    "name": "belle grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/belle grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-belle-grey",
+    "name": "belle grey",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/belle grey.png"
+  },
+  {
+    "id": "qua-seramik-60x120-belle-vizon",
+    "name": "belle vizon",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/belle vizon.png"
+  },
+  {
+    "id": "qua-seramik-60x120-belle-white",
+    "name": "belle white",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/belle white.png"
+  },
+  {
+    "id": "qua-seramik-60x120-bengal-oxide-60x120",
+    "name": "bengal oxide 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/bengal oxide 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-capri-maple-60x120",
+    "name": "capri maple 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/capri maple 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-carrara-matt-60x120",
+    "name": "carrara matt 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/carrara matt 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-cemento-silver-60x120",
+    "name": "CEMENTO SILVER 60X120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/CEMENTO SILVER 60X120.jpg"
+  },
+  {
+    "id": "qua-seramik-60x120-city-light-grey-60x120",
+    "name": "city light grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/city light grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-city-slate-60x120",
+    "name": "city slate 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/city slate 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-clam-shell-bronze-60x120",
+    "name": "clam shell bronze 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/clam shell bronze 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-concept-light-grey",
+    "name": "concept light grey",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/concept light grey.png"
+  },
+  {
+    "id": "qua-seramik-60x120-crown-60x120",
+    "name": "crown 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/crown 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-enigma",
+    "name": "enigma",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/enigma.png"
+  },
+  {
+    "id": "qua-seramik-60x120-epoch-cotto-60x120",
+    "name": "epoch cotto 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/epoch cotto 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-floreale-60x120",
+    "name": "floreale 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/floreale 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-fluxo",
+    "name": "fluxo",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/fluxo.png"
+  },
+  {
+    "id": "qua-seramik-60x120-indiana-bianco",
+    "name": "indiana bianco",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/indiana bianco.png"
+  },
+  {
+    "id": "qua-seramik-60x120-jadore-60x120",
+    "name": "jadore 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/jadore 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-lapis-antrasit-60x120",
+    "name": "lapis antrasit 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/lapis antrasit 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-laroc-creamy-60x120",
+    "name": "laroc creamy 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/laroc creamy 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-laroc-vizon-60x120",
+    "name": "laroc vizon 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/laroc vizon 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-lava-grey",
+    "name": "lava grey",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/lava grey.png"
+  },
+  {
+    "id": "qua-seramik-60x120-lava-sand-60x120",
+    "name": "lava sand 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/lava sand 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-loft-beige-60x120",
+    "name": "loft beige 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/loft beige 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-loft-cenere-60x120",
+    "name": "loft cenere 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/loft cenere 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-loft-white-60x120",
+    "name": "loft white 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/loft white 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-marfil-rosso-6-12",
+    "name": "marfil rosso 6.12",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/marfil rosso 6.12.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mellow-gold-60x120",
+    "name": "mellow gold 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mellow gold 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mercury-60x120",
+    "name": "mercury 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mercury 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-milan-60x120",
+    "name": "milan 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/milan 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mior-grey-60x120",
+    "name": "mior grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mior grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mior-grey-decofon-60x120",
+    "name": "mior grey decofon 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mior grey decofon 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mior-white-60x120",
+    "name": "mior white 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mior white 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-miracle-6x12",
+    "name": "miracle 6x12",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/miracle 6x12.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mood-ivory",
+    "name": "mood ivory",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mood ivory.png"
+  },
+  {
+    "id": "qua-seramik-60x120-mosaica-nero-60x120",
+    "name": "mosaica nero 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/mosaica nero 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-olbia-grey-60x120",
+    "name": "olbia grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/olbia grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-otawa-onyx-60x120",
+    "name": "otawa onyx 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/otawa onyx 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-parla-60x120",
+    "name": "parla 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/parla 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-prague-beige-60x120",
+    "name": "prague beige 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/prague beige 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-prague-grey-60x120",
+    "name": "prague grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/prague grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-pulpis-sand-60x120",
+    "name": "pulpis sand 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/pulpis sand 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-qua-mystic-60x120",
+    "name": "qua mystic 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/qua mystic 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-salamanca-cassano-60x120",
+    "name": "salamanca cassano 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/salamanca cassano 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-samba-60x120",
+    "name": "samba 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/samba 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-sortie-grey-60x120",
+    "name": "sortie grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/sortie grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-stark-graphite-60x120",
+    "name": "stark graphite 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/stark graphite 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x120-sukha-bookmatch",
+    "name": "sukha bookmatch",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/sukha bookmatch.png"
+  },
+  {
+    "id": "qua-seramik-60x120-travertine-silver",
+    "name": "travertine silver",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/travertine silver.png"
+  },
+  {
+    "id": "qua-seramik-60x120-vortex-60x12",
+    "name": "vortex 60x12",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/vortex 60x12.png"
+  },
+  {
+    "id": "qua-seramik-60x120-wilbur-grey-60x120",
+    "name": "wilbur grey 60x120",
+    "brand": "qua-seramik",
+    "size": "60x120",
+    "image": "/urunler/qua-seramik/60x120/wilbur grey 60x120.png"
+  },
+  {
+    "id": "qua-seramik-60x60-ares-beyaz",
+    "name": "ares beyaz",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/ares beyaz.png"
+  },
+  {
+    "id": "qua-seramik-60x60-aria-grigio",
+    "name": "aria grigio",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/aria grigio.png"
+  },
+  {
+    "id": "qua-seramik-60x60-ark-black-60x60",
+    "name": "ark black 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/ark black 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-ark-silver-60x60",
+    "name": "ark silver 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/ark silver 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-aurora-60x60",
+    "name": "aurora 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/aurora 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-azura-soft",
+    "name": "azura soft",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/azura soft.png"
+  },
+  {
+    "id": "qua-seramik-60x60-bianco-river",
+    "name": "bianco river",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/bianco river.png"
+  },
+  {
+    "id": "qua-seramik-60x60-blue-jeans-60",
+    "name": "blue jeans 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/blue jeans 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-canyon-grigio-60",
+    "name": "canyon grigio 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/canyon grigio 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-concreto-2-0",
+    "name": "concreto 2.0",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/concreto 2.0.png"
+  },
+  {
+    "id": "qua-seramik-60x60-core-silver-60x60",
+    "name": "core silver 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/core silver 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-crema-marfil-60x60",
+    "name": "crema marfil 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/crema marfil 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-crema-travertino-60",
+    "name": "crema travertino 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/crema travertino 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-gaios-60",
+    "name": "gaios 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/gaios 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-holmes-beyaz-60x60",
+    "name": "holmes beyaz 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/holmes beyaz 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-ivorie-terrazzo",
+    "name": "ivorie-terrazzo",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/ivorie-terrazzo.png"
+  },
+  {
+    "id": "qua-seramik-60x60-jasmin",
+    "name": "jasmin",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/jasmin.png"
+  },
+  {
+    "id": "qua-seramik-60x60-lagom-antrasit-60",
+    "name": "lagom antrasit 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/lagom antrasit 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-lagom-gra-60x60",
+    "name": "lagom gra 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/lagom gra 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-lagom-sand-60",
+    "name": "lagom sand 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/lagom sand 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-loft-cenere-60x60",
+    "name": "loft cenere 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/loft cenere 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-luna-cool-grey",
+    "name": "luna cool grey",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/luna cool grey.png"
+  },
+  {
+    "id": "qua-seramik-60x60-luna-offwhite-60",
+    "name": "luna offwhite 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/luna offwhite 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-luna-sand-60x60",
+    "name": "luna sand 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/luna sand 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-marjinal-beyaz-60x60",
+    "name": "marjinal beyaz 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/marjinal beyaz 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-milano-marfil-60x60",
+    "name": "milano marfil 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/milano marfil 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-nordic-grey",
+    "name": "nordic grey",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/nordic grey.png"
+  },
+  {
+    "id": "qua-seramik-60x60-pulpis-grey-60",
+    "name": "pulpis grey 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/pulpis grey 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-qua-mystic-60x60",
+    "name": "qua mystic 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/qua mystic 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-screenshot-2026-12-24-at-4-21-33-pm",
+    "name": "Screenshot 2026-12-24 at 4.21.33 PM",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/Screenshot 2026-12-24 at 4.21.33 PM.png"
+  },
+  {
+    "id": "qua-seramik-60x60-screenshot-2026-12-24-at-4-24-23-pm",
+    "name": "Screenshot 2026-12-24 at 4.24.23 PM",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/Screenshot 2026-12-24 at 4.24.23 PM.png"
+  },
+  {
+    "id": "qua-seramik-60x60-shanti-60x60",
+    "name": "shanti 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/shanti 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-space-antrasit-60x60",
+    "name": "space antrasit 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/space antrasit 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-stark-smoke-60",
+    "name": "stark smoke 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/stark smoke 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-statuario-60x60",
+    "name": "statuario 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/statuario 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-tales-beyaz-60x60",
+    "name": "tales beyaz 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/tales beyaz 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-terrazzo-ac-k-gri",
+    "name": "terrazzo-açık-gri",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/terrazzo-açık-gri.png"
+  },
+  {
+    "id": "qua-seramik-60x60-tiziana",
+    "name": "tiziana",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/tiziana.png"
+  },
+  {
+    "id": "qua-seramik-60x60-travertine-beige-qua",
+    "name": "travertine beige qua",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/travertine beige qua.png"
+  },
+  {
+    "id": "qua-seramik-60x60-valery-clair-60x60",
+    "name": "valery clair 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/valery clair 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-venato-onice-60x60",
+    "name": "venato onice 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/venato onice 60x60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-venato-onice-gris-60",
+    "name": "venato onice gris 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/venato onice gris 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-venezia-gold-60",
+    "name": "venezia gold 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/venezia gold 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-venezia-grey-60",
+    "name": "venezia grey 60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/venezia grey 60.png"
+  },
+  {
+    "id": "qua-seramik-60x60-ventus-ivory-60x60",
+    "name": "ventus ivory 60x60",
+    "brand": "qua-seramik",
+    "size": "60x60",
+    "image": "/urunler/qua-seramik/60x60/ventus ivory 60x60.png"
+  },
+  {
+    "id": "rino-seramik-60x120-agrega-gri-6-12",
+    "name": "agrega gri 6.12",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/agrega gri 6.12.jpg"
+  },
+  {
+    "id": "rino-seramik-60x120-arctic-6-12",
+    "name": "arctic 6.12",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/arctic 6.12.png"
+  },
+  {
+    "id": "rino-seramik-60x120-diamond-bone-6-12",
+    "name": "diamond bone 6.12",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/diamond bone 6.12.jpg"
+  },
+  {
+    "id": "rino-seramik-60x120-diamond-gri",
+    "name": "diamond gri",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/diamond gri.png"
+  },
+  {
+    "id": "rino-seramik-60x120-diamond-white",
+    "name": "diamond white",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/diamond white.png"
+  },
+  {
+    "id": "rino-seramik-60x120-onix-gri-6-12",
+    "name": "onix gri 6.12",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/onix gri 6.12.jpg"
+  },
+  {
+    "id": "rino-seramik-60x120-traverten-beige",
+    "name": "traverten beige",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/traverten beige.png"
+  },
+  {
+    "id": "rino-seramik-60x120-traverten-bone",
+    "name": "traverten bone",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/traverten bone.png"
+  },
+  {
+    "id": "rino-seramik-60x120-viva-bone-6-12",
+    "name": "viva bone 6.12",
+    "brand": "rino-seramik",
+    "size": "60x120",
+    "image": "/urunler/rino-seramik/60x120/viva bone 6.12.jpg"
+  },
+  {
+    "id": "majorca-tiffany-60x120-black-calacatta-60x120",
+    "name": "black calacatta 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/black calacatta 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-bony-perla-60x120",
+    "name": "bony perla 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/bony perla 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-capraia-60x120",
+    "name": "capraia 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/capraia 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-cenere-60x120",
+    "name": "cenere 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/cenere 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-cielo-60x120",
+    "name": "cielo 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/cielo 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-feza-60x120",
+    "name": "feza 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/feza 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-florentina-60x120",
+    "name": "florentina 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/florentina 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-fusion-grey-60x120",
+    "name": "fusion grey 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/fusion grey 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-marble-falls-60x120",
+    "name": "marble falls 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/marble falls 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-marea-60x120",
+    "name": "marea 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/marea 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-marmaros-60x120",
+    "name": "marmaros 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/marmaros 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-mimoza-60x120",
+    "name": "mimoza 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/mimoza 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-norgay-60x120",
+    "name": "norgay 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/norgay 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-panthera-60x120",
+    "name": "panthera 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/panthera 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-platium-60x120",
+    "name": "platium 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/platium 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-sophia-60x120",
+    "name": "sophia 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/sophia 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-vera-60x120",
+    "name": "vera 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/vera 60x120.png"
+  },
+  {
+    "id": "majorca-tiffany-60x120-vincent-60x120",
+    "name": "vincent 60x120",
+    "brand": "majorca-tiffany",
+    "size": "60x120",
+    "image": "/urunler/majorca-tiffany/60x120/vincent 60x120.png"
   }
 ]
